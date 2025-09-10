@@ -1,0 +1,89 @@
+[
+    {
+      "item_id": 399,
+      "bonus": "Yellow",
+      "base_price": 118000000,
+      "min_quality": 130.0,
+      "high_quality_price": 151000000
+    },
+    {
+      "item_id": 391,
+      "bonus": "Yellow",
+      "base_price": 110000000,
+      "min_quality": 130,
+      "high_quality_price": 155000000
+    },
+    {
+      "item_id": 614,
+      "bonus": "Yellow",
+      "base_price": 161000000,
+      "min_quality": 130,
+      "high_quality_price": 190000000
+    },
+    {
+      "item_id": 108,
+      "bonus": "Yellow",
+      "base_price": 32000000
+    },
+    {
+        "item_id": 484,
+        "bonus": "Yellow",
+        "base_price": 33000000
+    },
+    {
+      "item_id": 24,
+      "bonus": "Yellow",
+      "base_price": 35000000
+    },
+    {
+      "item_id": 488,
+      "bonus": "Yellow",
+      "base_price": 35000000
+    },
+    {
+      "item_id": 25,
+      "bonus": "Yellow",
+      "base_price": 35000000
+    },
+    {
+      "item_id": 30,
+      "bonus": "Yellow",
+      "base_price": 52000000
+    },
+    {
+      "item_id": 612,
+      "bonus": "Yellow",
+      "base_price": 54000000
+    },
+    {
+      "item_id": 174,
+      "bonus": "Yellow",
+      "base_price": 48000000
+    },
+    {
+      "item_id": 233,
+      "bonus": "Yellow",
+      "base_price": 41000000
+    },
+    {
+      "item_id": 1153,
+      "bonus": "Yellow",
+      "base_price": 100000000
+    },
+    {
+      "item_id": 486,
+      "bonus": "Yellow",
+      "base_price": 22000000
+    },
+    {
+      "item_id": 395,
+      "bonus": "Yellow",
+      "base_price": 51000000
+    },
+    {
+      "item_id": 237,
+      "bonus": "Yellow",
+      "base_price": 56000000
+    }
+  ]
+  
